@@ -30,4 +30,10 @@ It should just work (but do let me know.)
     - pico2_timer_Waveshare-RP2350-Touch-LCD-2.8_v1.uf2
 
 # Source
-
+  - You do not need these (as they are embedded in the above uf2 files).
+  - Desktop
+    - These two files each auto run on the flash of the appropriate device.
+  - Flash-ST7796
+    - all of the files in the flash
+  - Flash-Waveshare-RP2350-Touch-LCD-2.8_v1
+    - all of the files in the flash
